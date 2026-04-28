@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;600;700&family=Tenor+Sans&display=swap" rel="stylesheet">
+    <style>
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            letter-spacing: 0.55em;
+        }
+
+      .card-heading {
+            font-family: 'Tenor Sans', sans-serif;
+            text-align: center;
+            letter-spacing: 0.46em;
+      }
+      .card {
+            background: linear-gradient(
+                145deg,
+                rgba(22, 18, 35, 0.90) 0%,
+                rgba(15, 12, 28, 0.95) 50%,
+                rgba(22, 18, 35, 0.90) 100%
+            );
+            border: 1px solid rgba(180, 175, 210, 0.30);
+            border-radius: 8px;
+            box-shadow:
+                0 0 0 1px rgba(255,255,255,0.04) inset,
+                0 8px 48px rgba(0, 0, 0, 0.7),
+                0 0 30px rgba(120, 100, 180, 0.08);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            padding: 32px 36px 28px;
+        }
+        .login-link {
+            text-align: center;
+        }
+ 
+    </style>
+</head>
+
+<body>
+    <video class="bg-video" autoplay muted loop playsinline>
+        <source src="bgvdo.mp4" type="video/mp4">
+    </video>
+
+    <header class="topbar">
+        <div class="logo">
+            <img src="logo.jpeg" alt="Nocturna">
+        </div>
+    </header>
+
+    <div class="form-container">
+        <h2>NOCTURNA</h2>
+        <div class="card">
+            <p class="card-heading">CREATE YOUR ACCOUNT</p>
+            <form action="home.html" method="get">
+                <label for="fname">Username:</label><br>
+                <input type="text" id="fname" name="fname" placeholder="Enter your username"><br>
+
+                <div class="field-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password">
+                </div>
+                <div class="field-group">
+                    <label for="confirm">Confirm Password</label>
+                    <input type="password" id="confirm" name="confirm" placeholder="Re-enter password" required>
+                </div>
+                <input type="submit" value="CREATE ACCOUNT">
+            </form>
+            <p class="login-link">Already have an account? <a href="login.html">Sign in</a></p>
+        </div>
+    </div>
+
+</body>
+</html>

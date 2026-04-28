@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <video class="bg-video" autoplay muted loop playsinline>
+        <source src="bgvdo.mp4" type="video/mp4">
+    </video>
+
+    <header class="topbar">
+        <div class="logo">
+            <img src="logo.jpeg" alt="Nocturna">
+        </div>
+    </header>
+
+    <div class="form-container">
+        <h2>NOCTURNA</h2>
+        <form action="home.html">
+            <label for="fname">Username:</label><br>
+            <input type="text" id="fname" name="fname" placeholder="Enter your username"><br>
+
+            <label for="lpass">Password:</label><br>
+            <input type="password" id="lpass" name="lpass" placeholder="Enter your password"><br><br>
+
+            <input type="submit" value="Login">
+
+            <div class="divider">OR</div>
+
+            <button type="button" class="btn-google">
+                <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google">
+                Continue with Google
+            </button>
+        </form>
+
+        <p class="register-link">Don't have an account? <a href="register.html">Register</a></p>
+    </div>
+</body>
+</html>
